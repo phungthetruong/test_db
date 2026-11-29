@@ -1,9 +1,9 @@
 [
 {
-"inter_admob": "off",
+"inter_admob": "on",
 "native_admob": "ca-app-pub-2015200783771402/910892",
 "banner_admob": "ca-app-pub-2015200783771402/791449",
 "on_inter": "off",
-"on_inapp": "off"
+"on_inapp": "on"
 }
 ]
